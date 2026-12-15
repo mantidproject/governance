@@ -17,6 +17,7 @@
 - Moving to external mail provider? (Tom)
 - Can we move from Linode -> STFC cloud?
 - Mantid modernization (Pete)
+  - @Pete, you asked to list instruments using `scanIndex`. Do you mean the `isScanning` mechanism coming from the `ScanningWorkspaceBuilder` class ?
 - Governance document [PR](https://github.com/mantidproject/governance/pull/25/) (Pete)
 - Algorithms to deprecate [issue](https://github.com/mantidproject/mantid/issues/42624)
 - Review [roadmap](https://github.com/orgs/mantidproject/projects/47/views/1)
