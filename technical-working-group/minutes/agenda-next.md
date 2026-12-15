@@ -6,11 +6,12 @@
   - Remove archive.mantidproject.org
   - Remove trac.mantidproject.org
   - Migration to github actions https://github.com/mantidproject/mantid/issues/39497
-- Schedule for removing legacy Instrument View
+- Schedule for removing legacy Instrument View (Tom & Sarah)
 - Mantid Strategy for modularisation (Michael)
 - ISIS Benchmarking project for Next Gen (Sarah)
 
 # Discussion Topics
+- Review comments - Update https://developer.mantidproject.org/ReviewingAPullRequest.html (Sarah)
 - Process for patch releases (is it fit for purpose?)
 - New logo for v7.1
 - Moving to external mail provider? (Tom)
