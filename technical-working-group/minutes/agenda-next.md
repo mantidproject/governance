@@ -28,3 +28,4 @@
 - Risk register (Sarah)
 - [Community standards](https://github.com/mantidproject/mantid/community) according to github (Pete)
 - Linode replacement (Sarah)
+- Removing the legacy instrument view (v7.2 at the earliest)
